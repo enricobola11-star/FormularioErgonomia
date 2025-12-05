@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Formulario Perguntas de Ergonomia</title>
+</head>
+<body>
+
+
+    <main>
+        <section class="formulario-section">
+            <h2>Formulario De Ergonomia</h2>
+
+            <form method="post" action="enviaparabancodedados.php" class="formulario">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone">
+
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" name="idade" min="16" max="80">
+                </fieldset>
+            
+                <fieldset>
+                    <legend>Pergunta 1</legend>
+                    <label for="curso">Vamos fazer algumas perguntas pra vc</label>
+                    <label>Você mantém a coluna reta ao sentar durante o trabalho?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pergunta 2</legend>
+                    <label>Sua cadeira possui ajuste de altura adequado para sua mesa?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset> 
+                
+                <fieldset>
+                    <legend>Pergunta 3</legend>
+                    <label>Você faz pausas regulares durante atividades repetitivas?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Pergunta 4</legend>
+                    <label>A iluminação do seu local de trabalho é suficiente para evitar esforço visual?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset>  
+                
+                <fieldset>
+                    <legend>Pergunta 5</legend>
+                    <label>Seus pés ficam totalmente apoiados no chão ou em um apoio específico??</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset> 
+
+                <fieldset>
+                    <legend>Pergunta 6</legend>
+                    <label>O monitor está na altura dos olhos, evitando que você incline o queixo?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pergunta  7</legend>
+                    <label>Você ajusta a distância do monitor para evitar fadiga ocular?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pergunta  8</legend>
+                    <label>O layout do seu ambiente de trabalho evita movimentos desnecessários ou desconfortáveis?</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">SIM</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">NÃO</label>
+                    </div>
+                </fieldset>
+                <div class="botoes"></div>
+                    <button type="submit">Enviar Inscrição</button>
+                    <button type="reset">Limpar Formulario</button>
+            </form>
+</body>
+</html>
